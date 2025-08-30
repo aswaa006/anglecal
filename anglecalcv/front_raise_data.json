@@ -1,0 +1,3557 @@
+[
+  {
+    "frame": 1,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 2,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 3,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 4,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 5,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 6,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 7,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 8,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 159
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 9,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 159
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 10,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 157
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 11,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 157
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 12,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 157
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 13,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 155
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 14,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 155
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 15,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 155
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 16,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 156
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 17,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 155
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 18,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 156
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 19,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 20,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 21,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 22,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 23,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 24,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 25,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 26,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 27,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 28,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 29,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 30,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 31,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 32,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 33,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 34,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 35,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 36,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 37,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 38,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 39,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 40,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 41,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 42,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 43,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 44,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 45,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 46,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 47,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 48,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 49,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 50,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 51,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 52,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 160
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 53,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 157
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 54,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 160
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 55,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 158
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 56,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 11,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 57,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 16,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 58,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 20,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 59,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 17,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 60,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 15,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 61,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 13,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 62,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 15,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 63,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 21,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 64,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 26,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 65,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 13,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 66,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 67,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 68,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 69,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 70,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 71,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 72,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 73,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 74,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 75,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 76,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 77,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 78,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 79,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 80,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 81,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 82,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 83,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 84,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 85,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 86,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 87,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 88,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 89,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 90,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 91,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 92,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 93,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 94,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 95,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 96,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 97,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 98,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 99,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 100,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 11,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 101,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 11,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 102,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 10,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 103,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 104,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 105,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 106,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 107,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 158
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 108,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 160
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 109,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 156
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 110,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 156
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 111,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 112,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 113,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 114,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 115,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 116,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 117,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 118,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 119,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 120,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 121,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 122,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 123,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 124,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 125,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 126,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 127,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 128,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 129,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 130,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 131,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 132,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 133,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 134,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 135,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 136,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 137,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 138,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 160
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 139,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 158
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 140,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 155
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 141,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 142,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 12,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 143,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 16,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 144,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 17,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 145,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 18,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 146,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 18,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 147,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 12,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 148,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 149,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 150,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 151,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 152,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 154,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 11,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 155,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 156,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 157,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 158,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 159,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 160,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 160
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 161,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 159
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 162,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 160
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 163,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 164,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 165,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 166,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 167,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 168,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 169,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 170,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 171,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 172,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 173,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 174,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 175,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 176,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 177,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 178,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 179,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 180,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 181,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 12,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 182,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 183,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 184,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 185,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 186,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 187,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 188,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 189,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 190,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 191,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 192,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 193,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 194,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 195,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 196,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 197,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 198,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 199,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 200,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 201,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 202,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 203,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 204,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 205,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 206,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 207,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 208,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 209,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 210,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 211,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 212,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 213,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 214,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 215,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 216,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 217,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 218,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 159
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 219,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 154
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 220,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 152
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 221,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 146
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 222,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 13,
+      "elbow_angle": 145
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 223,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 12,
+      "elbow_angle": 156
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 224,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 17,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 225,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 16,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 226,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 15,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 227,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 228,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 153
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 229,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 34,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 230,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 23,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 231,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 232,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 234,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 13,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 235,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 236,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 237,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 238,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 239,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 240,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 241,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 242,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 243,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 244,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 245,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 246,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 247,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 248,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 249,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 250,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 251,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 252,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 253,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 254,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 255,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 256,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 257,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 258,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 259,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 260,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 261,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 262,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 263,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 264,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 265,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 266,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 267,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 268,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 269,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 154
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 270,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 158
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 271,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 158
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 272,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 273,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 274,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 275,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 276,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 277,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 278,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 279,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 280,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 281,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 282,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 283,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 284,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 285,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 286,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 287,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 288,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 289,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 290,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 291,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 292,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 293,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 294,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 164
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 295,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 160
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 296,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 157
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 297,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 155
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 298,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 150
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 299,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 145
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 300,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 151
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 301,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 17,
+      "elbow_angle": 148
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 302,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 17,
+      "elbow_angle": 157
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 303,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 24,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 304,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 21,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 305,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 23,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 306,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 16,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 307,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 10,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 308,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 2,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 309,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 310,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 311,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 312,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 314,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 315,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 316,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 317,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 318,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 320,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 321,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 322,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 323,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 324,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 325,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 326,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 327,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 328,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 329,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 4,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 330,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 179
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 331,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 332,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 6,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 333,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 175
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 334,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 8,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 335,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 336,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 13,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 337,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 13,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 338,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 12,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 339,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 10,
+      "elbow_angle": 176
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 340,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 10,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 341,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 10,
+      "elbow_angle": 178
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 342,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 177
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 343,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 9,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 344,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 345,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 346,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 347,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 348,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 7,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 349,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 5,
+      "elbow_angle": 160
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 350,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 3,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 351,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 352,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 161
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 353,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 354,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 355,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 356,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 357,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 358,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 359,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 162
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 360,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 163
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 361,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 362,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 363,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 166
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 364,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 365,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 366,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 367,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 368,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 369,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 370,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 165
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 371,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 372,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 373,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 374,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 375,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 172
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 376,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 377,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 378,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 379,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 380,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 381,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 382,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 383,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 1,
+      "elbow_angle": 167
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 384,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 168
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 385,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 386,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 387,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 388,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 389,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 390,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 391,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 169
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 392,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 170
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 393,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 394,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 395,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 396,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 397,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 173
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 398,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 171
+    },
+    "feedback": "Arm too high \u274c"
+  },
+  {
+    "frame": 399,
+    "reps": 1,
+    "joints": {
+      "shoulder_angle": 0,
+      "elbow_angle": 174
+    },
+    "feedback": "Arm too high \u274c"
+  }
+]
